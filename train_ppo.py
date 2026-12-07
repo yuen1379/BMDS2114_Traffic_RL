@@ -4,7 +4,7 @@ import torch
 from stable_baselines3 import PPO
 from shared_env import SEEDS, TOTAL_TIMESTEPS, GAMMA, set_global_seed, make_sumo_env, evaluate_policy_metrics
 
-ALGO_NAME = "PPO_v3"
+ALGO_NAME = "PPO_v2"
 
 
 def run_single_seed(seed):
